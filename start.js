@@ -1,6 +1,6 @@
 // Public browsing must remain available if the sign-in library cannot load.
 try {
-  await import('./backend.js?v=20261201-count');
+  await import('./backend.js?v=20261201-count-check');
 } catch {
   const config=window.OITAN_CONFIG||{};
   window.OitanBackend={

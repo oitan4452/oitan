@@ -14,8 +14,9 @@ export function initAnalytics(client,isAdmin){
   const button=document.createElement('button');button.type='button';button.textContent='アクセス数';button.className='stats-open';
   (document.querySelector('.top-actions')||document.querySelector('header')).append(button);
   const dialog=document.createElement('dialog');dialog.className='stats-dialog';
-  dialog.innerHTML='<div class="stats-head"><h2>アクセス数</h2><button type="button" aria-label="アクセス数を閉じる">×</button></div><p>あなた専用の集計画面です</p><div class="stats-content" aria-live="polite"></div><p class="stats-help">日本時間で集計 ／ ページが開かれた回数です<br>ログイン中の管理者は除外します<br>人数ではありません 同じ人の再読み込みや自動アクセスも含む場合があります<br>計測開始前のデータはありません</p>';
+  dialog.innerHTML='<div class="stats-head"><h2>アクセス数</h2><button type="button" aria-label="アクセス数を閉じる">×</button></div><p>あなた専用の集計画面です</p><button type="button" class="stats-test">記録テスト（1回加算）</button><p class="stats-test-result" role="status"></p><div class="stats-content" aria-live="polite"></div><p class="stats-help">日本時間で集計 ／ ページが開かれた回数です<br>ログイン中の管理者は除外します<br>人数ではありません 同じ人の再読み込みや自動アクセスも含む場合があります<br>計測開始前のデータはありません</p>';
   document.body.append(dialog);dialog.querySelector('button').onclick=()=>dialog.close();
+  dialog.querySelector('.stats-test').onclick=async()=>{const test=dialog.querySelector('.stats-test'),result=dialog.querySelector('.stats-test-result'),c=window.OITAN_CONFIG;test.disabled=true;try{const response=await fetch(c.supabaseUrl+'/rest/v1/rpc/oitan_track_view',{method:'POST',headers:{apikey:c.publishableKey,'Content-Type':'application/json'},body:JSON.stringify({p_page:page})});if(!response.ok)throw new Error('HTTP '+response.status);result.textContent='テストの1回を保存しました 閉じて開き直すと集計に反映されます';}catch(error){result.textContent='テスト送信に失敗しました '+error.message;}finally{test.disabled=false;}};
   button.onclick=async()=>{dialog.showModal();const body=dialog.querySelector('.stats-content');body.textContent='読み込み中…';
     try{const {data,error}=await client.rpc('oitan_view_stats');if(error)throw error;
       const rows=Array.isArray(data)?data:[],today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(new Date());

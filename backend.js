@@ -36,7 +36,7 @@ window.OitanBackend = {
       if (!config.supabaseUrl || !config.publishableKey) return {isAdmin:false,signedIn:false};
       const session=checked(await db().auth.getSession()).session;
       const isAdmin=session?await owner():false;
-      import('./analytics.js?v=20261201-count').then(({initAnalytics})=>initAnalytics(db(),isAdmin)).catch(()=>{});
+      import('./analytics.js?v=20261201-count-check').then(({initAnalytics})=>initAnalytics(db(),isAdmin)).catch(()=>{});
       return {signedIn:!!session,isAdmin};
     }
     if (method==='GET') {

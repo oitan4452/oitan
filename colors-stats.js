@@ -1,5 +1,5 @@
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2.86.0';
-import {initAnalytics} from './analytics.js?v=20261201-count';
+import {initAnalytics} from './analytics.js?v=20261201-count-check';
 const c=window.OITAN_CONFIG;
 if(c?.supabaseUrl&&c?.publishableKey){
  const client=createClient(c.supabaseUrl,c.publishableKey);
