@@ -3,7 +3,14 @@ let started=false;
 export function initAnalytics(client,isAdmin){
   if(started)return;started=true;
   const page=location.pathname.endsWith('colors.html')?'colors':'library';
-  if(!isAdmin){client.rpc('oitan_track_view',{p_page:page}).catch(()=>{});return;}
+  if(!isAdmin){
+    // Supabase RPC builders are thenables, not native Promises. Assimilate the
+    // builder so the request actually executes before handling failures.
+    Promise.resolve(client.rpc('oitan_track_view',{p_page:page})).then(({error})=>{
+      if(error)console.warn('アクセス数を記録できませんでした:',error.message);
+    }).catch(error=>console.warn('アクセス数を記録できませんでした:',error.message));
+    return;
+  }
   const button=document.createElement('button');button.type='button';button.textContent='アクセス数';button.className='stats-open';
   (document.querySelector('.top-actions')||document.querySelector('header')).append(button);
   const dialog=document.createElement('dialog');dialog.className='stats-dialog';
