@@ -1,6 +1,6 @@
 // Public browsing must remain available if the sign-in library cannot load.
 try {
-  await import('./backend.js?v=20261201-count-check');
+  await import('./backend.js?v=20261201-images');
 } catch {
   const config=window.OITAN_CONFIG||{};
   window.OitanBackend={
@@ -15,5 +15,5 @@ try {
     async login(){throw new Error('管理機能を読み込めませんでした。SafariやChromeで開き直してください。');},
     async logout(){}
   };
-  await import('./vault.js?v=20261129-mobile');
+  await import('./vault.js?v=20261201-images');
 }

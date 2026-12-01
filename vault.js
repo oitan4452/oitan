@@ -86,6 +86,7 @@
     return {
       id:typeof item.id === 'string' && /^[a-f0-9-]{36}$/.test(item.id) ? item.id : 'custom:'+crypto.randomUUID(),
       title:item.title.trim().slice(0,120), category:item.category,
+      thumbnail:window.OitanBackend.validImage(item.thumbnail)?item.thumbnail:'',
       image:window.OitanBackend.validImage(item.image) || isValidImage(item.image) || /^\/media\/[a-f0-9-]{36}\.(png|jpg|webp|gif)$/.test(item.image || '') ? item.image : '', colors,
       tags:Array.isArray(item.tags) ? item.tags.filter(tag => typeof tag === 'string').map(tag => tag.slice(0,60)).slice(0,20) : [],
       prompt:String(item.prompt || '').slice(0,50000), notes:String(item.notes || '').slice(0,20000),
@@ -108,7 +109,7 @@
     if (item.category === 'palette') {
       visual = `<span class="palette-card">${item.colors.map(color => `<span style="background:${color}"></span>`).join('')}</span>`;
     } else if (item.image) {
-      visual = `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy">`;
+      visual = `<img src="${escapeHtml(item.thumbnail||item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" decoding="async">`;
     }
     const saved = favorites.has(item.id);
     return `<article class="material-card" style="--delay:${Math.min(index,11)*20}ms"><button class="card-open" data-open="${escapeHtml(item.id)}" aria-label="${escapeHtml(item.title)}の詳細を開く"><span class="card-image">${visual}<span class="card-type">${escapeHtml(categoryInfo(item.category).label)}</span></span><span class="card-copy"><span class="card-title">${escapeHtml(item.title)}</span><span class="card-subtitle">${escapeHtml(item.tags.slice(0,2).join(' / ') || categoryInfo(item.category).english)}</span></span></button><span class="card-bottom-line"></span></article>`;
@@ -138,10 +139,10 @@
   function renderGallery(){
     const host=$('#hero-gallery');if(!host)return;
     const images=allItems().filter(item=>['pose','outfit','expression'].includes(item.category)&&item.image);
-    const signature=images.map(item=>item.image).join('|');if(signature===gallerySignature)return;gallerySignature=signature;
+    const signature=images.map(item=>item.thumbnail||item.image).join('|');if(signature===gallerySignature)return;gallerySignature=signature;
     if(!images.length){gallerySizeObserver?.disconnect();host.replaceChildren();$('#gallery-pause').hidden=true;return;}
     const shuffled=images.map(item=>({item,key:Math.random()})).sort((a,b)=>a.key-b.key).slice(0,12).map(entry=>entry.item);
-    const track=shuffled.map(item=>'<img src="'+escapeHtml(item.image)+'" alt="" loading="lazy">').join('');
+    const track=shuffled.map(item=>'<img src="'+escapeHtml(item.thumbnail||item.image)+'" alt="" loading="lazy" decoding="async">').join('');
     host.innerHTML='<div class="gallery-track"><div class="gallery-set">'+track+'</div><div class="gallery-set">'+track+'</div></div>';
     // Keep the same distance per second, regardless of the image count or viewport.
     gallerySizeObserver?.disconnect();

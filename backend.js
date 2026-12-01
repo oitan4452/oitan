@@ -1,4 +1,5 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.86.0';
+import {uploadCompact,addImageOptimizer} from './image-tools.js?v=20261201-images';
 
 
 const config = window.OITAN_CONFIG || {};
@@ -16,15 +17,13 @@ function clean(input) {
   if (sections.length > 30) throw new Error('セクションは30個までです。');
   return {title:input.title,category:input.category,tags:input.tags||[],colors:input.colors||[],prompt:input.prompt||'',sections,notes:input.notes||'',source:input.source||'',created:input.created||Date.now(),updated:Date.now()};
 }
-async function imageFor(value,previous) {
-  if (!value) return {url:'',key:null};
-  if (value === previous && !value.startsWith('data:')) return {url:value,key:null};
+async function imageFor(value,previous,thumbnail=false) {
+  if (!value) return {url:'',keys:[]};
+  if (value === previous && !value.startsWith('data:')) return {url:value,keys:[]};
   if (!/^data:image\/(png|jpeg|webp|gif);base64,/.test(value)) throw new Error('画像を選び直してください。');
   const blob = await (await fetch(value)).blob();
   if (blob.size > 8*1024*1024) throw new Error('画像は8MB以下にしてください。');
-  const key = crypto.randomUUID()+'.'+({ 'image/png':'png','image/jpeg':'jpg','image/webp':'webp','image/gif':'gif' })[blob.type];
-  checked(await db().storage.from('oitan-images').upload(key,blob,{contentType:blob.type,upsert:false}));
-  return {url:db().storage.from('oitan-images').getPublicUrl(key).data.publicUrl,key};
+  return uploadCompact(db(),blob,{thumbnail});
 }
 window.OitanBackend = {
   validImage(value) {
@@ -36,6 +35,7 @@ window.OitanBackend = {
       if (!config.supabaseUrl || !config.publishableKey) return {isAdmin:false,signedIn:false};
       const session=checked(await db().auth.getSession()).session;
       const isAdmin=session?await owner():false;
+      if(isAdmin&&!document.querySelector('#optimize-start'))addImageOptimizer(db());
       import('./analytics.js?v=20261201-count-check').then(({initAnalytics})=>initAnalytics(db(),isAdmin)).catch(()=>{});
       return {signedIn:!!session,isAdmin};
     }
@@ -59,13 +59,15 @@ window.OitanBackend = {
     const record=clean(input);
     const uploaded=[];
     try {
-      const image=await imageFor(input.category==='palette'?'':input.image,previous?.record.image);
-      record.image=image.url;if(image.key)uploaded.push(image.key);
+      const image=await imageFor(input.category==='palette'?'':input.image,previous?.record.image,true);
+      record.image=image.url;uploaded.push(...image.keys);
+      if(image.url){record.thumbnail=image.thumbnail||(input.image===previous?.record.image?previous?.record.thumbnail:'')||'';record.imageOptimization=image.thumbnail?1:previous?.record.imageOptimization||0;}
       record.sections=await (async()=>{const result=[];for(const section of record.sections){
         const previousImage=(previous?.record.sections||[]).find(entry=>entry.image===section.image)?.image;
         const attachment=await imageFor(section.image,previousImage);
-        if(attachment.key)uploaded.push(attachment.key);
-        result.push({...section,image:attachment.url});
+        uploaded.push(...attachment.keys);
+        const oldSection=(previous?.record.sections||[]).find(entry=>entry.image===section.image);
+        result.push({...section,image:attachment.url,imageOptimization:attachment.keys.length?1:oldSection?.imageOptimization||0});
       }return result;})();
       const result=id ? await db().from('oitan_materials').update({record}).eq('id',id).eq('version',input.version).is('deleted_at',null).select('id,record,version').single() : await db().from('oitan_materials').insert({record}).select('id,record,version').single();
       return {item:decode(checked(result))};
@@ -77,4 +79,4 @@ window.OitanBackend = {
   async login(email,password) { checked(await db().auth.signInWithPassword({email,password})); if(!await owner()){await db().auth.signOut();throw new Error('このアカウントには編集権限がありません。');} },
   async logout() { checked(await db().auth.signOut()); }
 };
-await import('./vault.js?v=20261129-mobile');
+await import('./vault.js?v=20261201-images');
