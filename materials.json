@@ -1,0 +1,692 @@
+{
+  "items": [
+    {
+      "tags": [
+        "表情",
+        "怒る"
+      ],
+      "image": "material-3cae8292-b229-49da-912f-260aee3c9890.webp",
+      "notes": "むすっとした怒り顔",
+      "title": "怒った顔",
+      "colors": [],
+      "prompt": "【Expression】pouting, puffed cheeks, tightly pursed lips, slightly furrowed eyebrows, narrowed eyes, sulky expression",
+      "source": "",
+      "created": 1795709067554,
+      "updated": 1795877503308,
+      "category": "expression",
+      "sections": [
+        {
+          "text": "【Expression】wide open mouth, clenched teeth, sharply furrowed eyebrows, wide glaring eyes, tense cheeks, exaggerated angry expression",
+          "image": "material-7a6a9b0d-c1fb-4517-aa54-925d02fe8585.webp",
+          "label": "",
+          "heading": "むきー！",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】half-lidded glaring eyes, lowered eyebrows, tightly pressed lips, tense jaw, cold and restrained anger",
+          "image": "material-1bfb598b-e437-4c14-9cbc-29fd569fcbb4.webp",
+          "label": "",
+          "heading": "静かにキレる",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】watery glaring eyes, tears welling up, deeply furrowed eyebrows, trembling lower lip, flushed cheeks, frustrated angry expression",
+          "image": "material-042255b7-063d-4c8d-8b15-a1920b2f8411.webp",
+          "label": "",
+          "heading": "泣き怒り",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】half-lidded eyes, sideways glare, slightly lowered eyebrows, asymmetrical frown, one corner of the mouth pulled downward, visibly annoyed expression",
+          "image": "material-a5fcfc15-17b4-4dfc-9793-5b2384ae1833.webp",
+          "label": "",
+          "heading": "不機嫌顔",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-3cae8292-b229-49da-912f-260aee3c9890.webp",
+      "imageOptimization": 1,
+      "id": "5edb7ba1-2708-49de-8d6c-b12c37d09674",
+      "version": 6
+    },
+    {
+      "tags": [
+        "表情",
+        "悲しい"
+      ],
+      "image": "material-ebf0393e-65a0-4898-b6e7-3ca20a62fe74.webp",
+      "notes": "泣きそうな顔",
+      "title": "悲しい顔",
+      "colors": [],
+      "prompt": "【Expression】on the verge of tears, inner eyebrows raised, slightly trembling lips, glossy tear-filled eyes, strained sad expression, trying not to cry",
+      "source": "",
+      "created": 1795871060948,
+      "updated": 1795871631397,
+      "category": "expression",
+      "sections": [
+        {
+          "text": "【Expression】quietly sorrowful expression, downcast eyes, slightly lowered eyebrows, faintly downturned mouth, subdued sadness, distant melancholic gaze",
+          "image": "material-1385bf0f-8109-45c4-bd9e-90cf029a75cc.webp",
+          "label": "",
+          "heading": "静かに悲しむ",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】bittersweet smile, faint fragile smile, raised inner eyebrows, sorrowful eyes, subtle tension around the mouth, smiling through sadness",
+          "image": "material-f7fc5fb3-6897-4505-b74e-47d501a24481.webp",
+          "label": "",
+          "heading": "悲しげな微笑み",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】frustrated tearful expression, tightly knitted eyebrows, trembling clenched lips, tears gathering at the lower eyelids, struggling to hold back emotion",
+          "image": "material-cfdb05dd-7db0-4ad6-b482-aa23c4b8cf38.webp",
+          "label": "",
+          "heading": "悔し泣き",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】devastated expression, vacant unfocused stare, slightly parted lips, slack facial muscles, hollow sorrowful eyes, stunned silence, emotionally numb appearance",
+          "image": "material-7e80e3a5-fe04-4458-a583-2af2932f1a8c.webp",
+          "label": "",
+          "heading": "絶望",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-ebf0393e-65a0-4898-b6e7-3ca20a62fe74.webp",
+      "imageOptimization": 1,
+      "id": "49d9d74c-0997-4128-bd08-60532ec7e4a8",
+      "version": 4
+    },
+    {
+      "tags": [
+        "表情",
+        "笑顔"
+      ],
+      "image": "material-53680455-2bb1-4205-bfd9-76caba81330d.webp",
+      "notes": "無邪気な満面の笑み",
+      "title": "笑顔",
+      "colors": [],
+      "prompt": "【Expression】bright joyful smile, wide open-mouthed grin, raised cheeks, crescent-shaped smiling eyes, naturally lifted eyebrows, genuine happiness, carefree cheerful expression",
+      "source": "",
+      "created": 1795871585620,
+      "updated": 1795871616707,
+      "category": "expression",
+      "sections": [
+        {
+          "text": "【Expression】soft relaxed smile, gently curved lips, slightly drooping eyelids, softened eyes, faintly flushed cheeks, loose facial muscles, warm contented expression",
+          "image": "material-61a174c7-1c6f-4d4d-8f8f-33f46c4b2259.webp",
+          "label": "",
+          "heading": "ふにゃっとした笑顔",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】subtle sly grin, one corner of the mouth raised higher than the other, half-lidded eyes, slightly arched eyebrow, knowing smile, playful teasing expression",
+          "image": "material-778f2f38-0d49-4467-a858-4b600d1d1390.webp",
+          "label": "",
+          "heading": "ニヤリとした笑み",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】bashful smile, shy closed-mouth grin, slightly raised cheeks, flushed cheeks, eyes glancing sideways, gently knitted eyebrows, embarrassed but happy expression",
+          "image": "material-65b323e3-d1b1-4e8d-a4c1-bf3c5d042252.webp",
+          "label": "",
+          "heading": "照れ笑い",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】mischievous smirk, crooked toothy grin, narrowed amused eyes, one eyebrow raised, slightly exposed canine tooth, confident provocative smile, delighted teasing expression",
+          "image": "material-744a7552-bab7-4c82-97e6-5d26837917f3.webp",
+          "label": "",
+          "heading": "意地悪そうな笑顔",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-53680455-2bb1-4205-bfd9-76caba81330d.webp",
+      "imageOptimization": 1,
+      "id": "c3d72b4b-a946-41a8-9248-d9677dbd29c0",
+      "version": 3
+    },
+    {
+      "tags": [
+        "服"
+      ],
+      "image": "material-b26cc77b-eee7-4cc4-9a7a-7e2a92d7ca2c.webp",
+      "notes": "",
+      "title": "3color×sporty street wear",
+      "colors": [],
+      "prompt": "【Accessories】dark low-profile streetwear cap, 【好きな色】 cap, curved brim cap, minimal design, matte fabric, slightly oversized fit, worn casually, subtle urban fashion accent\n\n【Outfit】avant-garde Japanese streetwear, oversized experimental techwear, exaggerated baggy silhouette, three-color palette of 【好きな色①/参考オレンジ】, 【好きな色②/参考深緑】 and 【好きな色③/青】, asymmetrical color-blocked design, large solid-color fabric panels, irregular angular panel boundaries, sophisticated graphic composition, no printed patterns, extremely oversized high-neck jacket, thick padded collar, dropped shoulders, very wide balloon sleeves, boxy hip-length silhouette, 【好きな色①】 main body, one 【好きな色②】 shoulder panel, asymmetrical 【好きな色③】 sleeve sections, contrasting 【好きな色①】 sleeve cuffs, layered fabric construction, large geometric fabric inserts, visible reinforced seams, subtle topstitching, crinkled technical nylon, matte cotton panels, discreet industrial buckles, oversized utility pockets, wide hanging fabric tabs, extremely oversized balloon cargo pants, dramatically inflated thigh and knee volume, deep gathered fabric folds, elastic ankle cuffs, asymmetrical 【好きな色①】 and 【好きな色②】 trouser panels with 【好きな色③】 structural inserts, large integrated cargo pockets, adjustable fabric straps, sculptural rounded leg silhouette, chunky high-top sneakers with coordinated 【好きな色①】, 【好きな色②】 and 【好きな色③】 detailing, heavy sculptural soles, bold architectural color blocking, refined experimental street fashion",
+      "source": "",
+      "created": 1795887923635,
+      "updated": 1795888827573,
+      "category": "outfit",
+      "sections": [
+        {
+          "text": "【Accessories】 avant-garde nylon trapper hat, structured ear flaps, asymmetrical panel construction, 【好きな色①】 main fabric,【好きな色②】 side panels, muted 【好きな色③】 accents, matte technical nylon, subtle reinforced stitching, minimal industrial details\n\n★服カラーはこれ！: sage green× cream ivory× muted terracotta red",
+          "image": "material-546f231d-15ab-408c-8c1a-edbf085b99bb.webp",
+          "label": "",
+          "heading": "パイロット帽子ver.",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Accessories】【好きな色】bucket hat, downward-sloping brim, minimal design, matte fabric, slightly oversized fit, worn casually, subtle urban fashion accent\n\n★服カラーはこれ！: cobalt blue× apricot orange× warm ivory",
+          "image": "material-5fcf2b70-d5e6-4e4c-a0a1-77f4cd4835c5.webp",
+          "label": "",
+          "heading": "バケハver.",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Accessories】oversized cat-ear knit beanie, two pointed triangular corners resembling cat ears, integrated knitted cat-ear shape, soft chunky ribbed knit, slightly slouchy fit, 【好きな色①】 main color, 【好きな色②】 knitted accents, small 【好きな色③】 details, cozy streetwear aesthetic\n\n★服カラーはこれ！: vivid vermilion× ice mint× vanilla cream",
+          "image": "material-816cefc8-6d7a-4309-b088-bbbbe7f18af4.webp",
+          "label": "",
+          "heading": "猫ニット帽ver.",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-b26cc77b-eee7-4cc4-9a7a-7e2a92d7ca2c.webp",
+      "imageOptimization": 1,
+      "id": "29ae1374-36c0-4c90-bcef-da8da58944f9",
+      "version": 5
+    },
+    {
+      "tags": [
+        "表情",
+        "舌だし"
+      ],
+      "image": "material-f144e496-eace-4bfe-be4b-2abdae7570dd.webp",
+      "notes": "ぺろっと舌出し",
+      "title": "舌だし",
+      "colors": [],
+      "prompt": "【Expression】slightly open mouth, tongue tip protruding between the lips, gently raised mouth corners, relaxed eyebrows\n",
+      "source": "",
+      "created": 1795889044912,
+      "updated": 1795889045690,
+      "category": "expression",
+      "sections": [
+        {
+          "text": "【Expression】one eye closed, other eye open, slightly raised eyebrows, open mouth, tongue extended straight downward, raised mouth corners",
+          "image": "material-b559fe11-6a66-4da4-b5af-77573961c20c.webp",
+          "label": "",
+          "heading": "あっかんべー",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】slightly averted gaze, gently lowered upper eyelids, faintly flushed cheeks, asymmetrical smile, tongue tip protruding from one corner of the mouth",
+          "image": "material-a81c4192-8044-4d4a-9dbf-ea4f9afb3895.webp",
+          "label": "",
+          "heading": "照れながら舌出し",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】half-lidded eyes, direct gaze, one eyebrow slightly raised, asymmetrically raised mouth corner, tongue extended slightly beyond the lower lip",
+          "image": "material-608fda0f-73d7-4ca7-b5b7-7a32abe1afb1.webp",
+          "label": "",
+          "heading": "挑発的な舌出し",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Expression】heavy upper eyelids, relaxed eyebrows, slightly lowered jaw, loosely parted lips, tongue resting over the lower lip",
+          "image": "material-b1e36024-8dd8-4436-bff9-b4a26d09f37a.webp",
+          "label": "",
+          "heading": "脱力した舌出し",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-f144e496-eace-4bfe-be4b-2abdae7570dd.webp",
+      "imageOptimization": 1,
+      "id": "b4242903-0c73-4548-a78e-140d98d3b71e",
+      "version": 2
+    },
+    {
+      "tags": [
+        "服",
+        "スーツ"
+      ],
+      "image": "material-5459ea63-0e59-488a-b8ab-27cdc0cc4658.webp",
+      "notes": "色が多いので固定にしています",
+      "title": "Oversized Tailoring",
+      "colors": [],
+      "prompt": "【Outfit】oversized beige plaid suit, muted greige and light taupe color palette, fine brown and gray windowpane check pattern, matching two-piece suit, long oversized double-breasted blazer, relaxed dropped shoulders, wide notched lapels, loose straight silhouette, jacket extending to the upper thighs, dark brown buttons, large front flap pockets, white collared dress shirt underneath, loosely knotted brown striped necktie, black leather belt with a silver buckle, extremely wide-leg pleated suit trousers, high-waisted tailored trousers, dramatically oversized baggy pant legs, soft flowing fabric, deep front pleats, floor-length trousers pooling around the shoes, matching beige plaid fabric, white leather shoes with dark soles, relaxed vintage-inspired tailoring, contemporary oversized menswear",
+      "source": "",
+      "created": 1795891909133,
+      "updated": 1795891910102,
+      "category": "outfit",
+      "sections": [
+        {
+          "text": "【Outfit】oversized dusty terracotta plaid suit, muted warm terracotta red fabric, fine charcoal gray and muted ivory windowpane check pattern, matching two-piece suit, long oversized double-breasted blazer, relaxed dropped shoulders, wide notched lapels, loose straight silhouette, jacket extending to the upper thighs, dark charcoal buttons, large front flap pockets, ivory collared dress shirt underneath, loosely knotted charcoal gray striped necktie, dark leather belt with a silver buckle, extremely wide-leg pleated suit trousers, high-waisted tailored trousers, dramatically oversized baggy pant legs, soft flowing fabric, deep front pleats, floor-length trousers pooling slightly around the shoes, matching dusty terracotta plaid fabric, black leather loafers, relaxed vintage-inspired tailoring, contemporary oversized menswear",
+          "image": "material-db3326b7-99c0-4f2d-8a83-11f3e0b0a10b.webp",
+          "label": "",
+          "heading": "dusty terracotta red",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Outfit】oversized smoky blue plaid suit, muted dusty slate blue color palette, fine navy and soft gray windowpane check pattern, matching two-piece suit, long oversized double-breasted blazer, relaxed dropped shoulders, wide notched lapels, loose straight silhouette, jacket extending to the upper thighs, dark navy buttons, large front flap pockets, white collared dress shirt underneath, loosely knotted navy striped necktie, black leather belt with a silver buckle, extremely wide-leg pleated suit trousers, high-waisted tailored trousers, dramatically oversized baggy pant legs, soft flowing fabric, deep front pleats, floor-length trousers pooling around the shoes, matching smoky blue plaid fabric, white leather shoes with dark soles, relaxed vintage-inspired tailoring, contemporary oversized androgynous fashion",
+          "image": "material-e3d3198f-dc82-4686-a65a-2f5aa99ec45e.webp",
+          "label": "",
+          "heading": "smoky blue",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Outfit】oversized deep peacock green plaid suit, rich dark blue-green fabric, fine silver-gray and black windowpane check pattern, matching two-piece suit, long oversized double-breasted tailored blazer, structured woven suiting fabric, relaxed dropped shoulders, wide notched lapels, loose straight silhouette, jacket extending to the upper thighs, black buttons, large front flap pockets, black collared dress shirt underneath, loosely knotted silver-gray striped necktie, black leather belt with a silver buckle, extremely wide-leg pleated suit trousers, high-waisted tailored trousers, dramatically oversized baggy pant legs, soft flowing fabric, deep front pleats, floor-length trousers pooling around the shoes, matching deep peacock green plaid fabric, black leather loafers, relaxed vintage-inspired tailoring, contemporary oversized androgynous fashion",
+          "image": "material-5e43efb0-df68-4a9d-9949-5c08804947cb.webp",
+          "label": "",
+          "heading": "deep peacock green",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-5459ea63-0e59-488a-b8ab-27cdc0cc4658.webp",
+      "imageOptimization": 1,
+      "id": "eb048b4c-86f3-48d7-aa70-aea81b0ef598",
+      "version": 2
+    },
+    {
+      "tags": [
+        "立ち姿"
+      ],
+      "image": "material-ea5581b4-2d36-49df-baed-abb22296fb12.webp",
+      "notes": "比率3:4\n靴までしっかり入れているとfull body\nfaint mischievous charm → 統合してにやっと笑うこともある\n\n",
+      "title": "00",
+      "colors": [],
+      "prompt": "【Pose-Composition】full-body standing pose, relaxed contrapposto stance, body angled slightly in a three-quarter view, shoulders relaxed, one arm bent with the hand placed behind the head, elbow pointing outward, the other arm hanging naturally down along the side of the body, hips shifted to one side, one leg bearing most of the weight, the other leg lightly bent and placed inward, long lean silhouette, casual confident body language, faint mischievous charm, ",
+      "source": "",
+      "created": 1795893123853,
+      "updated": 1795894706367,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-c19c818d-5321-463a-88e5-b2254dedda4b.webp",
+          "label": "",
+          "heading": "01",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-ea5581b4-2d36-49df-baed-abb22296fb12.webp",
+      "imageOptimization": 1,
+      "id": "e1c49f78-4865-40e7-bf30-01284b1a09a4",
+      "version": 5
+    },
+    {
+      "tags": [
+        "立ち姿"
+      ],
+      "image": "material-b1b5b2eb-d5b8-4319-80d9-5871a84abbce.webp",
+      "notes": "比率3:4\n靴まで指定しているのでほぼfull body\nゆるいのでLoRA次第でめっちゃ動く\n俯瞰アングルと相性よさそう",
+      "title": "01",
+      "colors": [],
+      "prompt": "【Pose-Composition】full-body relaxed standing pose, both hands casually tucked into the trouser pockets, elbows slightly bent, shoulders relaxed and subtly slouched, upper body leaning slightly to one side, head gently tilted sideways, chin slightly lowered, body weight resting entirely on one leg, supporting leg mostly straight, the other leg loosely bent at the knee and lifted slightly off the ground, raised foot hanging naturally with the toe pointing downward, legs positioned asymmetrically, subtle hip shift, effortless laid-back posture, natural unposed body language",
+      "source": "",
+      "created": 1795893244655,
+      "updated": 1795894791148,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-ac74d88d-06ae-45ce-8fdb-7efd72d369a5.webp",
+          "label": "",
+          "heading": "01",
+          "imageOptimization": 1
+        },
+        {
+          "text": "",
+          "image": "material-95049c85-1975-4737-8a09-3eaf72385b49.webp",
+          "label": "",
+          "heading": "02",
+          "imageOptimization": 1
+        },
+        {
+          "text": "",
+          "image": "material-3bd3aa0e-ab9d-4d6c-b077-03240410aa3d.webp",
+          "label": "",
+          "heading": "03",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-b1b5b2eb-d5b8-4319-80d9-5871a84abbce.webp",
+      "imageOptimization": 1,
+      "id": "ae722810-4967-4e3b-b649-66e27d4cd87c",
+      "version": 4
+    },
+    {
+      "tags": [
+        "立ち姿"
+      ],
+      "image": "material-d8c61dc4-4166-4c0a-a43c-c07798cffea3.webp",
+      "notes": "比率3:5\n全身なら3:5～\n3:4は靴まで入れると足縮む",
+      "title": "02",
+      "colors": [],
+      "prompt": "【Pose-Composition】dynamic full-body standing pose, upper body bent deeply forward at the waist, torso leaning diagonally forward and slightly to one side, head raised slightly to look toward the viewer, shoulders tilted asymmetrically, one arm bent backward with the hand resting firmly on the hip, elbow pointing outward, the other arm bent and tucked behind the back, one leg supporting the body with a slightly bent knee, the opposite leg lifted and extended diagonally outward to the side, raised foot pointing outward with the toe slightly lowered, playful off-balance stance, pronounced forward lean, natural body twist, expressive asymmetrical silhouette, lively candid fashion pose",
+      "source": "",
+      "created": 1795893351889,
+      "updated": 1795894581659,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-8f4b4035-5480-48b0-a88f-8c3ede565708.webp",
+          "label": "",
+          "heading": "3:5/01",
+          "imageOptimization": 1
+        },
+        {
+          "text": "",
+          "image": "material-29845173-d257-444f-b08a-15ea1f310615.webp",
+          "label": "",
+          "heading": "3:4/01",
+          "imageOptimization": 1
+        },
+        {
+          "text": "",
+          "image": "material-26260618-1df5-40fb-af8c-3a97d3475e07.webp",
+          "label": "",
+          "heading": "3:4/02",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-d8c61dc4-4166-4c0a-a43c-c07798cffea3.webp",
+      "imageOptimization": 1,
+      "id": "f91ee8d2-30a9-46ce-b5be-ed11f62a388e",
+      "version": 5
+    },
+    {
+      "tags": [
+        "立ち姿"
+      ],
+      "image": "material-ddcbb4f7-246b-47a3-a616-2a8281454ae5.webp",
+      "notes": "比率3:4\n下半身服入れていないので半身shot\n顔いいねお前",
+      "title": "04",
+      "colors": [],
+      "prompt": "【Pose-Composition】standing pose, both arms raised with elbows bent outward, both hands placed behind the neck, fingers resting lightly against the nape, elbows spread wide to both sides, shoulders slightly raised, head tilted gently to one side and angled slightly downward, relaxed half-lidded gaze toward the viewer, upper body subtly leaning to one side, hips shifted sideways, gentle curve through the waist, relaxed asymmetrical posture, effortless confident body language, natural weight shift, casual fashion editorial pose",
+      "source": "",
+      "created": 1795893609645,
+      "updated": 1795893762580,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-9c4b4f10-46e1-4c1d-be1d-9d52bbaa91dc.webp",
+          "label": "",
+          "heading": "01",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-ddcbb4f7-246b-47a3-a616-2a8281454ae5.webp",
+      "imageOptimization": 1,
+      "id": "0ebbc320-99cc-414a-83f6-692ce1c6256b",
+      "version": 3
+    },
+    {
+      "tags": [
+        "立ち姿"
+      ],
+      "image": "material-3f421ded-252b-4e14-aefd-a8c89778cbc4.webp",
+      "notes": "比率3:4\n靴まで入れてるが比率3:4の為見切れ\nfull bodyなら3:5～",
+      "title": "05",
+      "colors": [],
+      "prompt": "【Pose-Composition】full-body relaxed standing pose, body facing the viewer at a slight three-quarter angle, one hand casually tucked deep into the trouser pocket, the opposite arm raised with the elbow bent outward, index and middle fingers lightly touching the temple beside the forehead, relaxed wrist, shoulders slightly angled, head tilted subtly toward the raised hand, hips shifted to one side, body weight resting mainly on the back leg, the other leg extended slightly forward with the knee relaxed, feet positioned apart with toes angled outward, natural asymmetrical stance, relaxed confident body language, subtle playful charm, elegant fashion editorial pose, single green leaf on top of the head clearly visible",
+      "source": "",
+      "created": 1795893868393,
+      "updated": 1795894845564,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-35f085cf-3a38-4dbf-a1f6-5003cbc3eed2.webp",
+          "label": "",
+          "heading": "01",
+          "imageOptimization": 1
+        },
+        {
+          "text": "",
+          "image": "material-3889cbed-1f9e-451c-9d43-0b854d986e76.webp",
+          "label": "",
+          "heading": "没",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-3f421ded-252b-4e14-aefd-a8c89778cbc4.webp",
+      "imageOptimization": 1,
+      "id": "4040abda-d81e-4b0f-a3ec-b58aef4b264e",
+      "version": 3
+    },
+    {
+      "tags": [
+        "立ち姿"
+      ],
+      "image": "material-22394faf-6b31-4981-a6be-15003212b927.webp",
+      "notes": "比率3:5\nよくわからないポーズ\n腕固定していないから色々動く\nスーツの時はかっこよかった",
+      "title": "06",
+      "colors": [],
+      "prompt": "【Pose-Composition】dynamic full-body standing pose, relaxed asymmetrical stance, upper body leaning slightly backward and to one side, hips pushed prominently to one side, torso subtly twisted, shoulders tilted at different heights, one arm raised across the front of the chest, elbow bent sharply outward, forearm held almost horizontally, wrist loosely bent downward, fingers relaxed and slightly curled, the other arm hanging loosely beside the hip, hand relaxed with fingers pointing downward, legs spread apart in an uneven stance, one leg supporting most of the body weight with a slightly bent knee, the opposite leg extended diagonally outward to the side, feet planted at different angles, head tilted slightly downward, eyes looking toward the viewer, playful confident body language, stylish off-balance silhouette, dynamic fashion editorial composition",
+      "source": "",
+      "created": 1795894291483,
+      "updated": 1795894455270,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-a1d69c00-6b13-49a4-a078-34635e3ba6f9.webp",
+          "label": "",
+          "heading": "3:5/01",
+          "imageOptimization": 1
+        },
+        {
+          "text": "",
+          "image": "material-aed7ba73-2ec2-4380-8f68-716bd1dbc87f.webp",
+          "label": "",
+          "heading": "3:4/01",
+          "imageOptimization": 1
+        },
+        {
+          "text": "",
+          "image": "material-3ba0c10b-bf72-4b0e-9e4a-4abe39aaf559.webp",
+          "label": "",
+          "heading": "3:4/02",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-22394faf-6b31-4981-a6be-15003212b927.webp",
+      "imageOptimization": 1,
+      "id": "a6aaaf9e-15c4-40fd-8ef4-63e83cf475e2",
+      "version": 3
+    },
+    {
+      "tags": [
+        "立ち姿"
+      ],
+      "image": "material-b35c5a09-f89d-4112-801c-430e1e4ecec3.webp",
+      "notes": "比率3:4\n3:4の為見切れ\n打率◎",
+      "title": "07",
+      "colors": [],
+      "prompt": "【Pose-Composition】full-body asymmetrical standing pose, body turned slightly sideways in a three-quarter view, upper body leaning subtly forward, torso gently curved, shoulders sloping naturally, head lowered and tilted slightly to one side, chin angled downward, eyes glancing sideways, one arm hanging loosely down beside the thigh with relaxed fingers, the opposite arm bent sharply at the elbow, hand resting against the side of the waist near the lower back, elbow pointing outward and backward, body weight resting entirely on one straight supporting leg, the opposite leg bent backward at the knee, lower leg lifted behind the body, raised foot hanging loosely with the toe pointing downward, knees positioned close together, relaxed off-balance silhouette, effortless casual posture, understated fashion editorial pose",
+      "source": "",
+      "created": 1795894374152,
+      "updated": 1795894387073,
+      "category": "pose",
+      "sections": [],
+      "thumbnail": "thumb-b35c5a09-f89d-4112-801c-430e1e4ecec3.webp",
+      "imageOptimization": 1,
+      "id": "14c4cc7f-6f8a-42be-8bbf-bfba3aa78476",
+      "version": 3
+    },
+    {
+      "tags": [
+        "座る"
+      ],
+      "image": "material-3790342b-6c84-4388-811f-6e7a8399ede0.webp",
+      "notes": "片膝を立てた気だるい座り方",
+      "title": "08",
+      "colors": [],
+      "prompt": "【Pose-Composition】sitting with one knee raised, opposite leg loosely extended forward, one forearm resting across the raised knee, other hand supporting the body from behind, relaxed shoulders, slightly leaning backward, asymmetrical posture",
+      "source": "",
+      "created": 1796038058380,
+      "updated": 1796038152193,
+      "category": "pose",
+      "sections": [],
+      "thumbnail": "thumb-3790342b-6c84-4388-811f-6e7a8399ede0.webp",
+      "imageOptimization": 1,
+      "id": "7d0dd12e-f5d8-4986-8e3b-6f44796dba4a",
+      "version": 4
+    },
+    {
+      "tags": [
+        "座る"
+      ],
+      "image": "material-b0805b7e-fc3e-4a17-914c-843eefd28484.webp",
+      "notes": "あぐらをかいて頬杖",
+      "title": "09",
+      "colors": [],
+      "prompt": "【Pose-Composition】sitting cross-legged, upper body leaning slightly forward, one elbow resting on the knee, cheek resting against the palm, opposite hand loosely resting on the ankle, relaxed curved posture, slightly tilted head",
+      "source": "",
+      "created": 1796038223766,
+      "updated": 1796038224189,
+      "category": "pose",
+      "sections": [],
+      "thumbnail": "thumb-b0805b7e-fc3e-4a17-914c-843eefd28484.webp",
+      "imageOptimization": 1,
+      "id": "17e8cd0b-c39b-4dfa-9b80-045ba9213448",
+      "version": 2
+    },
+    {
+      "tags": [
+        "座る"
+      ],
+      "image": "material-1466ffd8-cdd2-4e9a-9e80-8b09fc8f2ed2.webp",
+      "notes": "両膝を抱えた体育座り",
+      "title": "10",
+      "colors": [],
+      "prompt": "【Pose-Composition】sitting with both knees drawn toward the chest, arms loosely wrapped around the knees, hands resting over opposite forearms, chin resting on one knee, shoulders slightly rounded forward, compact curled-up posture",
+      "source": "",
+      "created": 1796038389450,
+      "updated": 1796136258290,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-a19f0cfb-2738-47c7-8598-db32b12888bc.webp",
+          "label": "",
+          "heading": "01",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-1466ffd8-cdd2-4e9a-9e80-8b09fc8f2ed2.webp",
+      "imageOptimization": 1,
+      "id": "bb00c8df-ae04-4c1a-a8ef-2f05712cc763",
+      "version": 3
+    },
+    {
+      "tags": [
+        "座り"
+      ],
+      "image": "material-0c4fdf38-cd56-41bb-9eff-7ca6d728ca7f.webp",
+      "notes": "脚を投げ出した脱力ポーズ",
+      "title": "11",
+      "colors": [],
+      "prompt": "【Pose-Composition】sitting with both legs stretched diagonally forward, one knee slightly bent, both palms planted behind the hips, upper body leaning backward, relaxed ankles, slightly raised chin, loose asymmetrical silhouette",
+      "source": "",
+      "created": 1796038488722,
+      "updated": 1796038688738,
+      "category": "pose",
+      "sections": [
+        {
+          "text": "",
+          "image": "material-a97f72c4-0d45-425e-8ea9-69e13a4664d8.webp",
+          "label": "",
+          "heading": "01",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-0c4fdf38-cd56-41bb-9eff-7ca6d728ca7f.webp",
+      "imageOptimization": 1,
+      "id": "e9b2d7a6-b894-4721-a06c-f6453b952be0",
+      "version": 3
+    },
+    {
+      "tags": [
+        "座る"
+      ],
+      "image": "material-14370ded-4c37-4bae-8e22-4e1a2d3c49df.webp",
+      "notes": "横座りで振り返るポーズ",
+      "title": "12",
+      "colors": [],
+      "prompt": "【Pose-Composition】side-sitting pose, both knees bent with legs folded to one side, weight shifted onto one hip, one hand supporting the body beside the hip, opposite hand resting on the upper thigh, torso gently twisted backward, looking back over the shoulder",
+      "source": "",
+      "created": 1796038532704,
+      "updated": 1796038533348,
+      "category": "pose",
+      "sections": [],
+      "thumbnail": "thumb-14370ded-4c37-4bae-8e22-4e1a2d3c49df.webp",
+      "imageOptimization": 1,
+      "id": "5b7d63b1-600b-4572-995d-ef936d7e9ff3",
+      "version": 2
+    },
+    {
+      "tags": [
+        "上半身"
+      ],
+      "image": "material-1fc23576-07d7-42f1-b65a-92e80b4acdf2.webp",
+      "notes": "おててだけ\n座り・立ちは別\nupper body portrait＝上半身なので取っても◎",
+      "title": "おてて",
+      "colors": [],
+      "prompt": "【Pose-Composition】upper body portrait, hands softly gathered near the chin, slightly inward posture",
+      "source": "",
+      "created": 1796305126826,
+      "updated": 1796305127295,
+      "category": "pose",
+      "sections": [],
+      "thumbnail": "thumb-1fc23576-07d7-42f1-b65a-92e80b4acdf2.webp",
+      "imageOptimization": 1,
+      "id": "bc6e9ec2-cf9b-487d-865f-e66db6123c48",
+      "version": 1
+    },
+    {
+      "tags": [
+        "表情",
+        "照れる"
+      ],
+      "image": "material-c3f1682d-3347-4553-ba5b-3212beca7827.webp",
+      "notes": "素直に照れる\n注意：恥ずかしさで限界は両目をつぶるので目の色指定等取ってください！",
+      "title": "照れ",
+      "colors": [],
+      "prompt": "【Eyes】slightly widened eyes, shy averted gaze\n【Expression】soft pink blush across both cheeks, bashful little smile, slightly raised inner eyebrows, relaxed lips",
+      "source": "",
+      "created": 1796307399081,
+      "updated": 1796307399748,
+      "category": "expression",
+      "sections": [
+        {
+          "text": "【Eyes】half-lidded eyes, sideways glance\n【Expression】deeply flushed cheeks, slightly furrowed eyebrows, tightly pursed lips, subtle pout, embarrassed and sulky expression",
+          "image": "material-4b172c43-c01f-4ac4-9f8c-b2da2ad2f315.webp",
+          "label": "",
+          "heading": "照れ隠しの不機嫌顔",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Eyes】tightly closed eyes\n【Expression】intense blush spreading across the cheeks and bridge of the nose, raised inner eyebrows, trembling lips, small awkward smile, overwhelmed embarrassment",
+          "image": "material-bb46dd22-3009-44e2-827d-57df115f7707.webp",
+          "label": "",
+          "heading": "恥ずかしさで限界",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Eyes】softly narrowed eyes, affectionate direct eye contact\n【Expression】rosy cheeks, gentle bashful smile, softly raised cheeks, relaxed droopy eyebrows, visibly delighted expression",
+          "image": "material-29c3bb29-ceee-4e05-9eaf-3dec6f50e6ba.webp",
+          "label": "",
+          "heading": "照れながらも嬉しそう",
+          "imageOptimization": 1
+        },
+        {
+          "text": "【Eyes】wide-open eyes, slightly watery eyes, startled direct gaze\n【Expression】heavy blush across the entire face, raised inner eyebrows, slightly parted lips, stiff facial muscles, speechless embarrassed expression",
+          "image": "material-82e6110c-115e-4c38-8e0f-180d4251c5ad.webp",
+          "label": "",
+          "heading": "動揺して固まる",
+          "imageOptimization": 1
+        }
+      ],
+      "thumbnail": "thumb-c3f1682d-3347-4553-ba5b-3212beca7827.webp",
+      "imageOptimization": 1,
+      "id": "76dd6350-c775-4bb8-bdae-abf7b241381d",
+      "version": 1
+    }
+  ]
+}

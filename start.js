@@ -1,19 +1,26 @@
-// Public browsing must remain available if the sign-in library cannot load.
-try {
-  await import('./backend.js?v=20261201-images');
-} catch {
-  const config=window.OITAN_CONFIG||{};
-  window.OitanBackend={
-    validImage(value){try{const url=new URL(value);return url.origin===new URL(config.supabaseUrl).origin&&url.pathname.startsWith('/storage/v1/object/public/oitan-images/');}catch{return false;}},
-    async request(path,options={}){
-      if(path==='/api/session')return {signedIn:false,isAdmin:false};
-      if((options.method||'GET')!=='GET')throw new Error('管理機能を読み込めませんでした。SafariやChromeで開き直してください。');
-      const response=await fetch(config.supabaseUrl+'/rest/v1/oitan_materials?select=id,record,version&deleted_at=is.null&order=created_at.asc',{headers:{apikey:config.publishableKey}});
-      if(!response.ok)throw new Error('素材に接続できませんでした。通信状態を確認して再読み込みしてください。');
-      return {items:(await response.json()).map(row=>({...row.record,id:row.id,version:row.version}))};
-    },
-    async login(){throw new Error('管理機能を読み込めませんでした。SafariやChromeで開き直してください。');},
-    async logout(){}
-  };
-  await import('./vault.js?v=20261201-images');
-}
+// Temporary GitHub-only public edition. No database, authentication or analytics calls.
+const base = new URL('./', import.meta.url);
+window.OitanBackend = {
+  readOnly: true,
+  validImage(value) {
+    if (typeof value !== 'string' || !value) return false;
+    try {
+      const url = new URL(value, base);
+      return url.origin === base.origin && url.pathname.startsWith(base.pathname) &&
+        /^(material|thumb)-[a-f0-9-]{36}\.webp$/.test(url.pathname.slice(base.pathname.length)) && !url.search && !url.hash;
+    } catch { return false; }
+  },
+  async request(path, options = {}) {
+    if ((options.method || 'GET') !== 'GET') throw new Error('現在は閲覧・コピー専用です。');
+    if (path === '/api/session') return {signedIn:false,isAdmin:false};
+    if (path !== '/api/items') throw new Error('対応していない操作です。');
+    const response = await fetch(new URL('materials.json?v=20261206-static', base));
+    if (!response.ok) throw new Error('素材を読み込めませんでした。ページを再読み込みしてください。');
+    const result = await response.json();
+    if (!Array.isArray(result.items)) throw new Error('素材データの形式を確認してください。');
+    return result;
+  },
+  async login() { throw new Error('現在は閲覧・コピー専用です。'); },
+  async logout() {}
+};
+await import('./vault.js?v=20261206-static');

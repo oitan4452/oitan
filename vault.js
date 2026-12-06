@@ -362,11 +362,11 @@
     customItems = result.items.map(normalizeItem);
     try { favorites = new Set(JSON.parse(localStorage.getItem('oitan-public-favorites') || '[]')); } catch {favorites = new Set();}
     $('#add-top').hidden = !isAdmin;
-    $('#admin-login').hidden = session.signedIn;
+    $('#admin-login').hidden = window.OitanBackend.readOnly || session.signedIn;
     $('#admin-logout').hidden = !session.signedIn;
     loading = false;
     render();
-    if(!window.OITAN_CONFIG?.supabaseUrl||!window.OITAN_CONFIG?.publishableKey){$('#empty-title').textContent='保存先の初期設定が必要です';$('#empty-copy').textContent='Supabaseの接続設定が完了すると、公開素材がここに表示されます。';}
+    if(!window.OitanBackend.readOnly&&(!window.OITAN_CONFIG?.supabaseUrl||!window.OITAN_CONFIG?.publishableKey)){$('#empty-title').textContent='保存先の初期設定が必要です';$('#empty-copy').textContent='Supabaseの接続設定が完了すると、公開素材がここに表示されます。';}
   }).catch(error => {
     loading = false;
     $('#empty-state').hidden = true;
